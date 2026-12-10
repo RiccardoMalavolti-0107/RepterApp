@@ -74,4 +74,4 @@ Console.WriteLine(mindenTav500Felett ? "Igen" : "Nem");
 
 List<string> celallomasok = jaratok.Select(j => j.Celallomas).ToList();
 bool szerepelBecs = celallomasok.Contains("Bécs");
-Console.WriteLine(szerepelBecs ? "Szerepel" : "Nem szerepel");
+Console.WriteLine(szerepelBecs ? "Szerepel" : "Nem szerepel"); //asd
