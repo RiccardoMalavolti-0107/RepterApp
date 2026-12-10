@@ -16,14 +16,15 @@ foreach (var sor in File.ReadAllLines("jaratok.txt").Skip(1))
     );
     jaratok.Add(jarat);
 }
-
+int szamlalo = 0;
 foreach (var item in jaratok)
 {
     if (item.Pontos == true && item.TavolsagKm <= 1000)
     {
-        Console.WriteLine(item);
+        szamlalo++;
     }
 }
+Console.WriteLine(szamlalo);
 Console.WriteLine("////////////////////////////////////////////////////////////////////////////////////////////////////////");
 foreach (var item in jaratok.Select(j => j.Legitarsasag).Distinct())
 {
@@ -36,3 +37,10 @@ foreach (var item in jaratok.OrderByDescending(j => j.UtasokSzama).Take(3))
     Console.WriteLine(item);
 }
 Console.WriteLine("////////////////////////////////////////////////////////////////////////////////////////////////////////");
+Console.WriteLine(jaratok.Sum(j => j.UtasokSzama));
+Console.WriteLine("////////////////////////////////////////////////////////////////////////////////////////////////////////");
+Console.WriteLine(jaratok.Average(j => j.JegyArEur));
+Console.WriteLine("////////////////////////////////////////////////////////////////////////////////////////////////////////");
+Console.WriteLine(jaratok.Max(j => j.TavolsagKm));
+Console.WriteLine(jaratok.Min(j => j.TavolsagKm));
+
