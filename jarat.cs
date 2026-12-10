@@ -6,13 +6,13 @@ namespace RepterApp
 {
     internal class jarat
     {
-        string JaratSzam { get; set; }
-        string Legitarsasag { get; set; }
+         public string JaratSzam { get; set; }
+        public string Legitarsasag { get; set; }
         string Celallomas { get; set; }
-        int TavolsagKm { get; set; }
-        int UtasokSzama { get; set; }
-        int JegyArEur { get; set; }
-        bool Pontos { get; set; }
+        public int TavolsagKm { get; set; }
+        public int UtasokSzama { get; set; }
+        public int JegyArEur { get; set; }
+        public bool Pontos { get; set; }
 
         public jarat(string jaratSzam, string legitarsasag, string celallomas, int tavolsagKm, int utasokSzama, int jegyArEur, bool pontos)
         {
